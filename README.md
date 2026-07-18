@@ -46,4 +46,4 @@ streamlit run app.py
 
 ## Author
 
-Junaid Habib
+Umar Asif
